@@ -8,7 +8,7 @@
 ## Course: {Student Course}
 A paragraph of your interests in computing and why you enrolled in your course
 
-## CO452 Lesson : {Fri 13:00 Derek}
+## CO452 Lesson : {Wed 9:00 Nicholas}
 1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-Paynn/wiki/App-21-01)   
 2. [App21-02-Grades](https://github.com/BNU-CO452/bluej-apps21-JamesPayne/wiki/App-21-02)   
 3. [App21-03-Products]()
